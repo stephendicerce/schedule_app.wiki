@@ -1,0 +1,1 @@
+Heres the Gantt chart software I think we should use. It is completely free for us and we should be able to collaborate. Just click the link and register https://b24-n5940b10805342.bitrix24.com/?secret=2xprrfvo
